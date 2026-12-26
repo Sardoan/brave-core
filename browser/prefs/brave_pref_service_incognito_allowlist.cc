@@ -61,6 +61,9 @@ base::span<const base::cstring_view> GetBravePersistentPrefNames() {
       ai_chat::prefs::kBraveChatAutocompleteProviderEnabled,
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
       brave::bookmarks::prefs::kShowAllBookmarksButton,
+#if !BUILDFLAG(IS_ANDROID)
+      brave::bookmarks::prefs::kConfirmOpenManyBookmarks,
+#endif  // !BUILDFLAG(IS_ANDROID)
   });
 
   return kAllowlist;

@@ -227,6 +227,9 @@
   <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_TABS_ALWAYS_HIDE_TAB_CLOSE_BUTTON" desc="The label for always hiding tab close button" formatter_data="webui=BraveSettings">
     Always hide tab close button
   </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_TABS_CONFIRM_OPEN_MANY_BOOKMARKS" desc="Label for the toggle that asks for confirmation before opening many bookmarks at once" formatter_data="webui=BraveSettings">
+    Ask before opening many bookmarks
+  </message>
   <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_TABS_MIDDLE_CLICK_CLOSE_TAB" desc="The label for allowing middle button click to close tabs" formatter_data="webui=BraveSettings">
     Allow middle button click to close tabs
   </message>

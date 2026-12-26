@@ -5,6 +5,7 @@
 
 #include "brave/browser/extensions/api/settings_private/brave_prefs_util.h"
 
+#include "brave/browser/ui/bookmark/brave_bookmark_prefs.h"
 #include "brave/browser/ui/tabs/brave_tab_prefs.h"
 #include "brave/common/pref_names.h"
 #include "brave/components/ai_chat/core/common/pref_names.h"
@@ -167,6 +168,10 @@ const PrefsUtil::TypedPrefMap& BravePrefsUtil::GetAllowlistedKeys() {
       settings_api::PrefType::kBoolean;
 
   // appearance prefs
+#if !BUILDFLAG(IS_ANDROID)
+  (*s_brave_allowlist)[brave::bookmarks::prefs::kConfirmOpenManyBookmarks] =
+      settings_api::PrefType::kBoolean;
+#endif  // !BUILDFLAG(IS_ANDROID)
   (*s_brave_allowlist)[kShowBookmarksButton] = settings_api::PrefType::kBoolean;
   (*s_brave_allowlist)[kShowSidePanelButton] = settings_api::PrefType::kBoolean;
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)

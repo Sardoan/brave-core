@@ -11,6 +11,7 @@ namespace brave::bookmarks::prefs {
 
 void RegisterProfilePrefs(PrefRegistrySimple* registry) {
   registry->RegisterBooleanPref(kShowAllBookmarksButton, true);
+  registry->RegisterBooleanPref(kConfirmOpenManyBookmarks, true);
 }
 
 }  // namespace brave::bookmarks::prefs

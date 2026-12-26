@@ -17,3 +17,10 @@ substitutions:
       list_name: deps
       values:
         - //brave/browser/resources/bookmark_icon:bookmark_icon_resources
+
+  - description: Make :impl depend on Brave's bookmark preferences.
+    insert_into_list:
+      target: impl
+      list_name: deps
+      values:
+        - //brave/browser/ui/bookmark:brave_bookmark_prefs

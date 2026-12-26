@@ -1,0 +1,15 @@
+diff --git a/chrome/browser/ui/bookmarks/bookmark_utils_desktop.cc b/chrome/browser/ui/bookmarks/bookmark_utils_desktop.cc
+index 276d7285a82bb49e3c3a37b7956c05370ad23fae..edb590471c808d1962dcff160928267773b7f58a 100644
+--- a/chrome/browser/ui/bookmarks/bookmark_utils_desktop.cc
++++ b/chrome/browser/ui/bookmarks/bookmark_utils_desktop.cc
+@@ -429,7 +429,9 @@
+ 
+   // Skip the prompt if there are few bookmarks.
+   size_t child_count = url_and_ids.size();
+-  if (child_count < bookmarks::kNumBookmarkUrlsBeforePrompting) {
++  if ((browser && !browser->GetProfile()->GetPrefs()->GetBoolean(
++                      brave::bookmarks::prefs::kConfirmOpenManyBookmarks)) ||
++      child_count < bookmarks::kNumBookmarkUrlsBeforePrompting) {
+     DoOpen(
+         browser, std::move(url_and_ids), initial_disposition,
+         bookmark_folder_node_id,

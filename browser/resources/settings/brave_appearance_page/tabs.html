@@ -94,6 +94,14 @@
   </div>
 </template> <!-- vertical_tabs_enabled.value -->
 
+<!-- Opening bookmark folders -->
+<settings-toggle-button
+  id="confirmOpenManyBookmarks"
+  pref-key="brave.bookmarks.confirm_open_many"
+  class="cr-row"
+  label="$i18n{SETTINGS_APPEARANCE_SETTINGS_TABS_CONFIRM_OPEN_MANY_BOOKMARKS}">
+</settings-toggle-button>
+
 <!-- Shared Pinned Tabs -->
 <template is="dom-if" if="[[isSharedPinnedTabsEnabled_()]]">
   <settings-toggle-button

@@ -13,6 +13,9 @@ namespace brave::bookmarks::prefs {
 inline constexpr char kShowAllBookmarksButton[] =
     "brave.bookmarks.show_all_bookmarks_button";
 
+inline constexpr char kConfirmOpenManyBookmarks[] =
+    "brave.bookmarks.confirm_open_many";
+
 void RegisterProfilePrefs(PrefRegistrySimple* registry);
 
 }  // namespace brave::bookmarks::prefs
